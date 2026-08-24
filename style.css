@@ -1,0 +1,150 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f2f4f7;
+    color: #263238;
+    font-family: Arial, sans-serif;
+}
+
+.login-container,
+.login-page {
+    display: grid;
+    min-height: 100vh;
+    padding: 20px;
+    place-items: center;
+}
+
+.login-card,
+.table-section {
+    width: 100%;
+    border: 1px solid #d6dce1;
+    border-radius: 6px;
+    background: white;
+    
+}
+
+.login-card {
+    max-width: 400px;
+    padding: 40px;
+    
+}
+
+.login-card h1,
+.login-card h2 {
+    margin-top: 0;
+}
+
+.login-card p,
+.intro,
+.section-heading p {
+    color: #68757d;
+}
+
+.account-links {
+    margin-top: 20px;
+    line-height: 1.8;
+    text-align: center;
+}
+
+.account-links a {
+    color: #1769aa;
+}
+
+.form-group {
+    margin: 18px 0;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #b9c2c9;
+    border-radius: 4px;
+}
+
+button,
+.login-btn,
+.logout-link {
+    display: inline-block;
+    padding: 10px 16px;
+    border: 0;
+    border-radius: 4px;
+    background: #1769aa;
+    color: white;
+    font-weight: bold;
+    text-decoration: arial;
+    cursor: pointer;
+}
+
+button,
+.login-btn {
+    text-align: center;
+    width: 100%;
+}
+
+
+
+.dashboard-container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.dashboard-header,
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.dashboard-header {
+    margin-bottom: 25px;
+}
+
+.dashboard-header h1,
+.section-heading h2 {
+    margin: 0 0 8px;
+}
+
+.table-section {
+    overflow-x: auto;
+}
+
+.section-heading {
+    padding: 20px;
+    border-bottom: 1px solid #d6dce1;
+}
+
+table {
+    width: 100%;
+    min-width: 600px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th,
+td {
+    padding: 14px 20px;
+    border-bottom: 1px solid #d6dce1;
+}
+
+th {
+    background: #e8f0f7;
+}
+
+@media (max-width: 600px) {
+    .dashboard-header,
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="dashboard-container">
+        <header class="dashboard-header">
+            <div>
+                <p class="eyebrow">Student Portal</p>
+                <h1>Dashboard</h1>
+                <p class="intro">Welcome to the student records overview.</p>
+            </div>
+            <a class="logout-link" href="login.html">Logout</a>
+        </header>
+
+        <section class="table-section" aria-labelledby="students-heading">
+            <div class="section-heading">
+                <h2 id="students-heading">Student Records</h2>
+                <p>Current enrolled students</p>
+            </div>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">ID</th>
+                            <th scope="col">Name</th>
+                            <th scope="col">Email</th>
+                            <th scope="col">Course</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>ST-001</td>
+                            <td>Alex Johnson</td>
+                            <td>alex.johnson@example.com</td>
+                            <td>Information Technology</td>
+                        </tr>
+                        <tr>
+                            <td>ST-002</td>
+                            <td>Maria Santos</td>
+                            <td>maria.santos@example.com</td>
+                            <td>Computer Science</td>
+                        </tr>
+                        <tr>
+                            <td>ST-003</td>
+                            <td>Jordan Lee</td>
+                            <td>jordan.lee@example.com</td>
+                            <td>Web Development</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
